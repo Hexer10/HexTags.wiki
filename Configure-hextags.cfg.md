@@ -1,0 +1,79 @@
+By default you file will look like this:
+
+ALL `//` will ignored.
+
+```
+//	HexTags - Hexah 
+//	Configuration file.
+//
+//	All the avaible colors are: https://goo.gl/VgAHbK (colorvariables supported).
+//	The priority is:
+//	1. STEAM ID --> Can be STEAM_0 or STEAM_1 .
+//	2. ADMIN GROUP --> It is selected only the first client group. Is needed a '@' before the group name.
+//	3. ADMIN FLAGS --> They are selected starting from the last (ztsrqponmlkjihgfedcba). If a client has both 'a' and 'b' flags, the tags of 'b' will be selected.
+//	4. (TOTAL)ONLINE TIME --> This need mostactive(https://forums.alliedmods.net/showthread.php?p=1751973) to work. Required time in seconds to get the tags. The '#' before the time is needed.
+//	5. TEAM --> Tag for a certain team name.CSGO Team names: CT, Terrorist, Spectator. Get the current team name with: /getteam .
+//	6. Default --> All players have these tags. This can be removed.
+//	
+//	Params (only works from chat tags/colors): 
+//	1. {time} --> This will be replaced with time, format: HH:MM
+//
+//	Every entry can be removed if for example you want only the 'ScoreTag'. 
+//
+//  Examples:
+//
+//	"Default" //All player will have this tags
+//	{
+//		"ScoreTag" "[Default]" //The scoreboard-tag
+//		"ChatTag"	"{darkblue}[Default]" //The chat-tag with the colors
+//		"ChatColor" "{purple}" //The chat color
+//		"NameColor" "{orchid}" //The name color
+//	}
+//	"@Admin"
+//	{
+//		"ScoreTag" "[Admin]" //The scoreboard-tag
+//		"ChatTag"	"{red}[Admin]" //The chat-tag
+//		"ChatColor" "{darkblue}" //The chat color
+//		"NameColor" "{grey2}" //The name color
+//	}
+//	"a"
+//	{
+//		"ScoreTag" "[Res]" //The scoreboard-tag
+//		"ChatTag"	"{red}[Res]" //The chat-tag
+//		"ChatColor" "{blue}" //The chat color
+//		"NameColor" "{grey}" //The name color
+//	}
+//	"#43200" //12h
+//	{
+//		"ScoreTag" "[Senior]" //The scoreboard-tag
+//		"ChatTag"	"{red}[Senior]" //The chat-tag
+//		"ChatColor" "{blue}" //The chat color
+//		"NameColor" "{grey}" //The name color
+//	}
+//	"Terrorist"
+//	{
+//		"ScoreTag" "[Terrorist]" //The scoreboard-tag
+//	}
+//
+// Start editing down this line!
+"HexTags"
+{
+
+}
+```
+
+If you want to use the STEAM way you will have the file like this:
+
+```
+"HexTags"
+{
+	"STEAM_0:0:138675850"
+	{
+		"ScoreTag"	"[BestPlayer]
+	}
+}
+```
+
+so the player with `STEAM_0:0:138675850` steam id will have the **only** score tag.
+
+***WIP***
