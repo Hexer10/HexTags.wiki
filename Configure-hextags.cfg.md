@@ -1,6 +1,6 @@
 By default you file will look like this:
 
-ALL `//` will ignored.
+ALL `//` lines will be ignored.
 
 ```
 //	HexTags - Hexah 
@@ -16,7 +16,8 @@ ALL `//` will ignored.
 //	6. Default --> All players have these tags. This can be removed.
 //	
 //	Params (only works from chat tags/colors): 
-//	1. {time} --> This will be replaced with time, format: HH:MM
+//	1. {time} --> This will be replaced with time, format: HH:MM. This works on with ChatTags
+//  2. {country} --> This will be replace with time, format: XX (Country code 2 ex: IT, EN, US, ...). This work both with Score/Chat Tags.
 //
 //	Every entry can be removed if for example you want only the 'ScoreTag'. 
 //
