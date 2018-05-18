@@ -3,10 +3,40 @@ By default you file will look like this:
 ALL `//` lines will be ignored.
 
 ```
+//
+// HexTags Configuration file.
+// by: Hexah
+// https://github.com/Hexer10/HexTags
+// 
+// Copyright (C) 2017 Mattia (Hexah|Hexer10|Papero)
+//
+// This file is part of the HexTags SourceMod Plugin.
+//
+// This program is free software; you can redistribute it and/or modify it under
+// the terms of the GNU General Public License, version 3.0, as published by the
+// Free Software Foundation.
+// 
+// This program is distributed in the hope that it will be useful, but WITHOUT
+// ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS
+// FOR A PARTICULAR PURPOSE. See the GNU General Public License for more
+// details.
+//
+// You should have received a copy of the GNU General Public License along with
+// this program. If not, see <http://www.gnu.org/licenses/>.
+//
+//
+//
 //	HexTags - Hexah 
 //	Configuration file.
 //
 //	All the avaible colors are: https://goo.gl/VgAHbK (colorvariables supported).
+//  Custom colors(DON'T MIX THEM):
+//     Put them at the "key" start.
+//  1. {rainbow} -> Make every character follow the rainbow colors.
+//  2. {random} -> Make every character random colored.
+//
+//	NOTE: Using Custom colors the max message length is gonna be half (from 128 to 64)
+//
 //	The priority is:
 //	1. STEAM ID --> Can be STEAM_0 or STEAM_1 .
 //	2. ADMIN GROUP --> It is selected only the first client group. Is needed a '@' before the group name.
@@ -18,6 +48,7 @@ ALL `//` lines will be ignored.
 //	Params (only works from chat tags/colors): 
 //	1. {time} --> This will be replaced with time, format: HH:MM. This works on with ChatTags
 //  2. {country} --> This will be replace with time, format: XX (Country code 2 ex: IT, EN, US, ...). This work both with Score/Chat Tags.
+//
 //
 //	Every entry can be removed if for example you want only the 'ScoreTag'. 
 //
@@ -33,7 +64,7 @@ ALL `//` lines will be ignored.
 //	"@Admin"
 //	{
 //		"ScoreTag" "[Admin]" //The scoreboard-tag
-//		"ChatTag"	"{red}[Admin]" //The chat-tag
+//		"ChatTag"	"{rainbow}[Admin]" //The chat-tag
 //		"ChatColor" "{darkblue}" //The chat color
 //		"NameColor" "{grey2}" //The name color
 //	}
@@ -41,14 +72,14 @@ ALL `//` lines will be ignored.
 //	{
 //		"ScoreTag" "[Res]" //The scoreboard-tag
 //		"ChatTag"	"{red}[Res]" //The chat-tag
-//		"ChatColor" "{blue}" //The chat color
+//		"ChatColor" "{rainbow}" //The chat color
 //		"NameColor" "{grey}" //The name color
 //	}
 //	"#43200" //12h
 //	{
 //		"ScoreTag" "[Senior]" //The scoreboard-tag
 //		"ChatTag"	"{red}[Senior]" //The chat-tag
-//		"ChatColor" "{blue}" //The chat color
+//		"ChatColor" "{random}" //The chat color
 //		"NameColor" "{grey}" //The name color
 //	}
 //	"Terrorist"
@@ -60,18 +91,6 @@ ALL `//` lines will be ignored.
 "HexTags"
 {
 
-}
-```
-
-If you want to use the STEAM way you will have the file like this:
-
-```
-"HexTags"
-{
-	"STEAM_0:0:138675850"
-	{
-		"ScoreTag"	"[BestPlayer]
-	}
 }
 ```
 
