@@ -23,11 +23,11 @@ ALL `//` lines will be ignored.
 //	To use a tag for everyone just put it in the main section "HexTags".
 //	
 //	Params (only works from chat tags/colors): 
-//	1. {time} --> Replaced with current time, format: HH:MM. This works only with ChatTags
+//  1. {time} --> Replaced with current time, format: HH:MM. This works only with ChatTags
 //  2. {country} --> Replaced with player's country: XX (Country code 2 ex: IT, EN, US, ...). This work both with Score/Chat Tags.
-//	3. {gang} --> Replaced with player's gang. ( https://goo.gl/YNY5YY )
+//  3. {gang} --> Replaced with player's gang. ( https://goo.gl/YNY5YY )
 //  4. {rmPoints} --> Replaced with player's rankme points. ( https://goo.gl/UW6x81 )
-//	5. {rmRank} --> Replaced with player's rankme rank. ( https://goo.gl/UW6x81 )
+//  5. {rmRank} --> Replaced with player's rankme rank. ( https://goo.gl/UW6x81 )
 ```
 
 All the text should put inside the `HexTags` sections:
