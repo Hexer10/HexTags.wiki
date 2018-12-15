@@ -1,5 +1,5 @@
 
-**`[SM] Unable to load plugin "HexTags.smx": Could not find required plugin "chat-processor"`**
+# [SM] Unable to load plugin "HexTags.smx": Could not find required plugin "chat-processor
 
 Make sure you have installed properly the [chat processor](https://forums.alliedmods.net/showthread.php?p=2448733).
 
