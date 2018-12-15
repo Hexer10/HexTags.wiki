@@ -8,7 +8,7 @@ Make sure you have installed properly the [chat processor](https://forums.allied
 
 
 # No entries found.
-`[hextags.smx] No entries found in: "addons\sourcemod\configs\hextags.cfg"`
+`[hextags.smx] No entries found in: "addons\sourcemod\configs\hextags.cfg`
 
 That's only a warning that "warns" that you have [configured](https://github.com/Hexer10/HexTags/wiki/Configure-hextags.cfg) the plugin yet.
 
