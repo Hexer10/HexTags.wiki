@@ -13,7 +13,7 @@ By default you file will look like this:
 //	
 //	Every tag is selected with insertion order; for example if you place the "Default" selector before the "z" selector, even the players with the "z" flag will get the default tags. Nested tags have the same behavoir.
 //	STEAM ID (SteamID) --> Can be STEAM_0 or STEAM_1 .
-//  Gang --> Just put Gang as selector, this will target all the players with a gang ( https://goo.gl/YNY5YY ).
+//	Gang --> Just put Gang as selector, this will target all the players with a gang ( https://goo.gl/YNY5YY ).
 //	ADMIN GROUP (AdminGroup) --> It is selected only the first client group. It is required a '@' before the group name.
 //	ADMIN FLAGS (AdminFlags) --> Allowed only if the client has any of the tags. It a '&' before the group name, or the selector length must be 1.
 //	Warden --> A player is warden. - Warden( https://goo.gl/rXhZCt )/ MyJailBreak( https://goo.gl/NMvq2J )
@@ -22,7 +22,7 @@ By default you file will look like this:
 //	RankMe --> Support for KentoRankme( https://goo.gl/UW6x81 ). Required score to get this tag. The '!' before the time is needed.
 //	TEAM (Team) --> Tag for a certain team name. CSGO Team names: CT, Terrorist, Spectator. Get the current team name with: /getteam .
 // 	NoPrime --> Need to SteamWorks to work ( https://goo.gl/hben3h ). Select only player that have not PrimeStatus in CSGO.
-//  Bots/Humans -> "bot" to target only bots and "human" to target only bot players.
+//	Bots/Humans -> "bot" to target only bots and "human" to target only bot players.
 //	Default --> All players who don't match any other section.
 //	
 //	Params (only works from chat tags/colors): 
